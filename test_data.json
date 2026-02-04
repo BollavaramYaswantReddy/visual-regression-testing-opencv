@@ -1,0 +1,26 @@
+[
+  {
+    "name": "production",
+    "url": "http://localhost:3333/",
+    "logo_selector": ".logo img",
+    "mask_selectors": [
+      ".timestamp"
+    ]
+  },
+  {
+    "name": "staging",
+    "url": "http://localhost:3331/",
+    "logo_selector": ".logo img",
+    "mask_selectors": [
+      ".timestamp"
+    ]
+  },
+  {
+    "name": "development",
+    "url": "http://localhost:3332/",
+    "logo_selector": ".logo img",
+    "mask_selectors": [
+      ".timestamp"
+    ]
+  }
+]

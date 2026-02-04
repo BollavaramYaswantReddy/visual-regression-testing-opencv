@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flow Labs Development</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      margin-left: 5px; /* Subtle change: logo shifted slightly */
+    }
+    .logo img {
+      width: 110px; /* Subtle change: smaller logo */
+      height: 55px;  /* Subtle change: smaller logo */
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 25px; /* Subtle change: increased spacing */
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px; /* Subtle change: smaller font */
+    }
+    .hero {
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 45px 20px; /* Subtle change: less padding */
+    }
+    .hero h2 {
+      font-size: 1.9em; /* Subtle change: slightly smaller */
+      color: #333;
+    }
+    .hero p {
+      font-size: 1.15em; /* Subtle change: slightly smaller */
+      color: #666;
+    }
+    .content {
+      padding: 20px 40px;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 8px 0; /* Subtle change: less padding */
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    /* Simple dynamic content */
+    .timestamp {
+      background: #e8f5e8;
+      padding: 9px; /* Subtle change: less padding */
+      margin: 18px 0; /* Subtle change: less margin */
+      border-radius: 4px; /* Subtle change: less rounded */
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="dev-logo.png" alt="Golden App Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Flow Labs Development</h2>
+    <p>This is the baseline application for all regression checks. Its layout, logo, and navigation are considered the correct and standard version.</p>
+  </section>
+
+  <section class="content">
+    <h3>About This App</h3>
+    <p>This application is the "Golden Application". Its design is the standard against which all regressions will be measured. It provides a stable and predictable user interface for testing purposes.</p>
+
+    <div class="timestamp">
+      <strong>Current Time:</strong> <span id="currentTime">Loading...</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Golden App. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function updateTime() {
+      const now = new Date();
+      document.getElementById('currentTime').textContent = now.toLocaleTimeString();
+    }
+
+    setInterval(updateTime, 1000);
+    updateTime(); // Initial call
+  </script>
+</body>
+</html>

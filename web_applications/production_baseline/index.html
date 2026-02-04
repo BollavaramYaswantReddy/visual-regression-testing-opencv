@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verve Labs Production</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+    .logo img {
+      width: 120px;
+      height: 60px;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .hero {
+      background-color: #f4f4f4;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .hero h2 {
+      font-size: 2em;
+      color: #333;
+    }
+    .hero p {
+      font-size: 1.2em;
+      color: #666;
+    }
+    .content {
+      padding: 20px 40px;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    /* Simple dynamic content */
+    .timestamp {
+      background: #e8f5e8;
+      padding: 10px;
+      margin: 20px 0;
+      border-radius: 5px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="prod-logo.png" alt="PROD App Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Verve Labs Production</h2>
+    <p>This is the baseline application for all regression checks. Its layout, logo, and navigation are considered the correct and standard version.</p>
+  </section>
+
+  <section class="content">
+    <h3>About This App</h3>
+    <p>This application is the "Production Application". Its design is the standard against which all regressions will be measured. It provides a stable and predictable user interface for testing purposes.</p>
+
+    <div class="timestamp">
+      <strong>Current Time:</strong> <span id="currentTime">Loading...</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Production App. All rights reserved.</p>
+  </footer>
+
+  <script>
+
+    function updateTime() {
+      const now = new Date();
+      document.getElementById('currentTime').textContent = now.toLocaleTimeString();
+    }
+
+    setInterval(updateTime, 1000);
+    updateTime(); // Initial call
+  </script>
+</body>
+</html>
